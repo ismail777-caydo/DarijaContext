@@ -1,0 +1,28 @@
+# Secrets and local environment configuration
+.env
+.env.*
+*.env
+!.env.example
+.streamlit/secrets.toml
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Local model files and Hugging Face cache
+models/
+model/
+.cache/huggingface/
+*.safetensors
+pytorch_model*.bin
+model*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+*.msgpack
+*.h5

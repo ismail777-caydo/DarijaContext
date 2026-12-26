@@ -1,0 +1,101 @@
+id,darija_text,context,reference_french,category,ambiguity_notes,validated_by_human
+1,واخا غادي نجي,صاحبو بقا كيقنع فيه يحضر للقاء وهو ما كانش باغي فالأول,"Bon, d'accord, je viendrai.",reluctant_agreement,واخا تقدر تعني الموافقة أو القبول بتردد والسياق كيبين التردد,false
+2,صافي دوز,جوج ديال الناس كيهضرو فالباب وواحد كيعطي الآخر الإشارة باش يدخل اللول,"Vas-y, passe.",permission_to_proceed,دوز تقدر تعني مر أو كمل والسياق هنا كيعطي معنى السماح بالمرور,false
+3,راه غير كنضحك معاك,واحد صاحبو تضايق من تعليق ساخر وهو كيوضح ليه أنه ما كانش كيقصد يجرحو,"Je plaisante, ne le prends pas mal.",teasing_reassurance,العبارة ممكن تكون مزاح أو دفاع عن النفس والسياق كيوضح أنها محاولة لتهدئة الصاحب,false
+4,ماشي مشكل,صاحبتها اعتاذرات حيث تأخرات على الموعد وصاحبتها بغات تطمنها أنها متفهمة,"Ce n'est pas grave, je comprends.",reassurance,العبارة ممكن تقلل من أهمية أمر أو تطمن شخصا والسياق كيبين التسامح والتفهم,false
+5,الله يرحم الوالدين عاوني فهاد الخدمة,واحد كيسول صاحبو يعاونو فترتيب الدار قبل ما يوصلو الضياف,"S'il te plaît, donne-moi un coup de main pour ranger la maison.",polite_request,التعبير دعاء حرفي ولكن كيستعمل كذلك للتوسل بأدب والسياق كيبين أنه طلب مساعدة,false
+6,قلبي تقبض ملي سمعت الخبر,La personne vient d'apprendre le décès d'un voisin très apprécié de la famille.,La nouvelle m'a serré le cœur.,grief,التعبير على انقباض القلب كيوصل الحزن والصدمة فهاد السياق,false
+7,فرحان ليك بزاف,Son amie vient de réussir un concours qu'elle préparait depuis longtemps.,Ça me fait vraiment plaisir pour toi.,shared_joy,السياق كيبين أن الفرحة للنجاح ديال شخص آخر ماشي فرحة شخصية فقط,false
+8,بقيت حاير شنو ندير,Un étudiant hésite entre une offre d'emploi et un stage universitaire reçus en même temps.,Je ne savais plus quoi faire.,indecision,حاير هنا كتعني محتارا بين اختيارات وماشي ضايعا فالمكان,false
+9,ما بقا فيا ما يتقال,"Après une longue journée de travail et de soins à son jeune enfant, la mère se dit épuisée.",Je n'en peux plus.,exhaustion,الترجمة الحرفية ما كتوضحش الإرهاق الشديد اللي كيبينو السياق,false
+10,عزيز عليا ولكن خاصني ناخد المسافة,"Une femme explique à son amie qu'elle tient toujours à son ancien partenaire, mais que la relation lui fait du mal.","Je tiens à lui, mais j'ai besoin de prendre mes distances.",relationship_boundary,عزيز عليا كتعبر على المودة وماشي على ثمن مادي والسياق كيوضح المقصود,false
+11,بغيت غير نهضر معاك,Une personne veut aborder un sujet délicat avec sa partenaire et précise qu'elle ne veut pas se disputer avec elle.,J'aimerais juste parler avec toi.,relationship_talk,غير كتخفف الطلب وكتوضح نية الحوار الهادئ فهاد السياق,false
+12,ما فهمتش علاش تبدلتي معايا,Un ami remarque que son ami l'évite depuis une discussion qu'ils ont eue.,Je ne comprends pas pourquoi tu es devenu distant avec moi.,friendship_tension,تبدلتي تقدر تعني تغير عام والسياق كيبين تبدل المعاملة والابتعاد,false
+13,خليها بيناتنا,Une amie confie un secret familial à une autre et lui demande de ne le répéter à personne.,Garde ça entre nous.,confidentiality,خليها ممكن تعني اترك الأمر أو احتفظ به والسياق كيوضح أنها السرية,false
+14,واش نتا ناسي ولا شنو,"Son frère avait promis de rapporter les médicaments, mais il est rentré sans les avoir achetés.",Tu as oublié ou quoi ?,family_reminder,السؤال فيه عتاب خفيف وماشي استفسار محايد على النسيان,false
+15,ماما راه تعبات اليوم,La fille demande à son frère de laisser leur mère se reposer après qu'elle a veillé pour s'occuper de leur grand-mère.,Maman est fatiguée aujourd'hui.,family_care,تعبات هنا كتعني ولات عيانة أو مرهقة والسياق كيبين أنها محتاجة ترتاح,false
+16,بغيت نمشي عند جدتي,Un enfant demande à ses parents s'il peut aller chez sa grand-mère ce week-end.,Je voudrais aller chez ma grand-mère.,family_visit,عند هنا كتدل على زيارة بيت الجدة ماشي الذهاب لمكان عملها,false
+17,خلي الوالد يرتاح شوية,Le père est rentré de l'hôpital et s'est endormi ; son fils parle à voix haute.,Laisse papa se reposer un peu.,family_care,يرتاح ممكن تعني يأخذ استراحة أو ينام والسياق كيوضح الحاجة للراحة بعد المرض,false
+18,راه خاصني نوجد للامتحان,Une étudiante a un examen demain et décline une sortie avec ses amies pour réviser.,Il faut que je révise pour l'examen.,studies,نوجد هنا معناها نراجع ونستعد للامتحان ماشي نجهز الامتحان نفسه,false
+19,الأستاذ قال لينا نردو البال,Le professeur explique les consignes de sécurité avant une expérience de chimie au laboratoire.,Le professeur nous a dit de faire attention.,studies_safety,نردو البال كتدل على الانتباه والحذر حسب تعليمات السلامة,false
+20,مازال ما ساليتش الخدمة,Un employé parle du rapport que son responsable lui a demandé et qu'il n'a pas encore terminé.,Je n'ai pas encore terminé le travail.,work_update,الخدمة هنا مهمة محددة فالسياق وماشي الوظيفة بصفة عامة,false
+21,نقدر نبدل معاك النهار,Une employée demande à son collègue s'il peut échanger son jour de garde avec le sien.,Est-ce qu'on peut échanger nos jours de travail ?,work_schedule,نبدل معاك كتعني تبادل المناوبة بيناتهم وماشي تغيير يوم واحد فقط,false
+22,عافاك صبر معايا شوية,Un client demande à l'agent d'assistance de patienter pendant qu'il cherche son numéro de dossier.,"Patiente encore un peu avec moi, s'il te plaît.",polite_request,عافاك كتخفف الطلب وكتزيد فيه الأدب ماشي مجرد أمر بالانتظار,false
+23,إلا ما فيها باس عاوني,Une étudiante demande à sa camarade de lui expliquer un exercice qu'elle n'a pas compris.,"Si ça ne te dérange pas, aide-moi, s'il te plaît.",polite_request,العبارة كتقدم الطلب بصيغة مهذبة والسياق كيوضح نوع المساعدة المطلوبة,false
+24,سمح ليا على الإزعاج,Une personne appelle son voisin tard le soir pour le prévenir d'une fuite d'eau.,Excuse-moi de te déranger.,apology,سمح ليا هنا اعتذار على المقاطعة وماشي طلب السماح عن خطأ آخر,false
+25,ما عنديش مانع,L'équipe propose de commencer la réunion à dix heures et un employé donne son accord.,Ça me va.,agreement,العبارة كتدل على الموافقة على الاقتراح وماشي على غياب أي مانع مادي,false
+26,حتى أنا كنظن هكا,Deux collègues sont d'accord pour reporter leur présentation afin d'avoir plus de temps pour se préparer.,Je pense pareil.,agreement,هكا كترجع للرأي المذكور قبلها والسياق كيوضح أن المتكلم كيتافق,false
+27,لا لا ماشي هكا قصدت,Un ami interprète un message bref comme un reproche ; son auteur précise que ce n'était pas son intention.,"Non, ce n'est pas ce que je voulais dire.",clarification,المتكلم كيعترض على تفسير كلامه وماشي بالضرورة على الفكرة كلها,false
+28,يمكن نعاودوها من بعد,Un rendez-vous au café est annulé à cause de la pluie et les deux personnes proposent de se voir un autre jour.,On peut remettre ça à plus tard.,rescheduling,نعاودوها تقدر تعني نكررها أو نأجلوها والسياق كيوضح إعادة تحديد الموعد,false
+29,دابا نجي,"Son amie l'attend devant la gare ; au téléphone, elle lui dit qu'elle est tout près.",J'arrive.,everyday_arrival,دابا نجي فهاد السياق معناها أنها جاية دابا وماشي وعد بالمجيء فالمستقبل,false
+30,راه زوين,Le cuisinier demande à son ami ce qu'il pense de la harira qu'il vient de préparer.,Elle est vraiment bonne.,everyday_opinion,زوين ممكن تعني جميل أو جيد والسياق ديال الطعام كيوضح أنها لذيذة,false
+31,هادشي جا فوقتو,بعد ما تعطلات الطوموبيل ولقاو كراج مفتوح فالليل,Ça tombe à pic.,everyday,التوقيت المناسب كيبان من أن الكراج مفتوح وقت الحاجة,false
+32,واش بغيتي نجيب ليك شي حاجة من السوق؟,الأم مريضة شوية وبنتها خارجة تشري الحاجيات,Tu veux que je te rapporte quelque chose du marché ?,family,السؤال عرض للمساعدة والتسوق ماشي سؤال عام,false
+33,غير شوية ونوصل لعندك,صاحبو كيتسناه قدام المحطة وهو باقي بعيد بدقائق,Je suis là dans un petit moment.,friendship,غير شوية كتفيد قرب الوصول وماشي مقدار دقيق للوقت,false
+34,رد بالك من الطريق,الأخت خارجة تسوق فالليل والطريق عامرة,Sois prudente sur la route.,family,التعبير هنا تحذير فيه اهتمام بالسلامة,false
+35,خلي ليا بلاصة حدّاك,طالب كيدخل للقسم وباغي يجلس حدا صاحبو,Garde-moi une place à côté de toi.,studies,الطلب على مقعد قريب فالقسم وليس ترك مكان عام,false
+36,ما تسرعش فالحكم عليه,صديق سمع إشاعة على زميل وباغي يواجهو,Ne le juge pas trop vite.,friendship,المقصود التريث قبل تكوين رأي على الشخص,false
+37,اليوم ماشي نهاري,بعد ما فاتاتو الحافلة ورسب فاختبار قصير,Ce n'est vraiment pas mon jour aujourd'hui.,emotions,عبارة إحباط من سلسلة أمور ما مشاتش مزيان,false
+38,كلشي غادي يدوز بخير,الأب كيواسي بنتو قبل عملية بسيطة,Tout va bien se passer.,family,طمأنة للمستقبل القريب ماشي تأكيد على نتيجة طبية,false
+39,ما قدرتش نكمل هاد النهار,موظف كيهضر على نهار طويل فيه ضغط ومواعيد كثيرة,Je n'arrive plus à tenir aujourd'hui.,work,المعنى هو التعب وعدم القدرة على المواصلة وليس إكمال مهمة بعينها,false
+40,دير خاطرك وتهلا فراسك,صديقة كتودع صاحبتها اللي غادي تسافر بوحدها,Prends soin de toi.,friendship,تعبير وداع حنون فيه اهتمام براحة المخاطب,false
+41,واش ممكن تهبط الصوت شوية؟,جار كيسمع الموسيقى بصوت عالي فالليل,Tu pourrais baisser un peu le volume ?,requests,طلب مهذب لتخفيض الصوت وليس النزول لمكان أدنى,false
+42,ما بغيتش نزيد نثقل عليك,شخص كيسول صاحبو المرهق واش يقدر يعاونو فانتقال الدار,Je ne veux pas t'en demander davantage.,friendship,ثقل عليك مجازي بمعنى زيادة الطلبات أو الأعباء,false
+43,نوضو بكري باش ما نتعطلوش,العائلة مخططة تمشي للبحر والرحلة بعيدة,Levons-nous tôt pour ne pas être en retard.,family,نتعطلو هنا بمعنى يتأخروا عن الانطلاق أو الوصول,false
+44,نسيت فين حطيت المفاتيح,واحد كيقلب على مفاتيح الدار قبل ما يخرج,J'ai oublié où j'ai mis les clés.,everyday,المتكلم نسى مكان المفاتيح وليس المفاتيح نفسها,false
+45,غير سولني قبل ما تاخدها,الأخت كتلقى خوها لابس جاكيتها بلا ما يستأذن,Demande-moi juste avant de la prendre.,family,الضمير راجع للجاكيت فالسياق والطلب على الاستئذان,false
+46,راه ماشي ضروري تجاوب دابا,شخص بعت رسالة حساسة لصاحبو وكيخفف عليه الضغط,Tu n'es pas obligé de répondre tout de suite.,friendship,المقصود إعطاء الوقت وعدم فرض جواب فوري,false
+47,كنت كنستناك من الصباح,زبون بقى كيتسنى التوصيل اللي تأخر بزاف,Je t'attends depuis ce matin.,everyday,صيغة الانتظار كتدل على أن الانتظار بدا فالصباح وما زال مستمرا,false
+48,نتا عارف شحال كنعزك,صديق كيبغي يبين لصاحبو قيمتو بعد خلاف,Tu sais à quel point tu comptes pour moi.,friendship,كنعزك هنا تعبير على المحبة والتقدير,false
+49,الله يسهل عليك فالمقابلة,الأخت غادية لمقابلة عمل وكتحس بالتوتر,Bon courage pour ton entretien.,work,دعاء بالتوفيق كيتترجم طبيعيا بتشجيع فهاد السياق,false
+50,واش لقيتي شي حل للمشكل؟,زميل كيسول على عطل تقني كان موقف الخدمة,Tu as trouvé une solution au problème ?,work,السؤال على حل عملي للمشكل التقني المذكور,false
+51,الخدمة باقا كتسنا,المسؤول كينبه الفريق أن التقرير مازال خاصو يتوجد,Le travail nous attend encore.,work,المقصود أن العمل مازال ما تسالاش وماشي انتظار شخص,false
+52,ما عنديش الوقت اليوم نخليوها لغدا؟,صاحبو اقترح عليه يتلاقاو اليوم وهو مشغول,Je n'ai pas le temps aujourd'hui. On remet ça à demain ?,friendship,اقتراح التأجيل كيخفف وقع الرفض,false
+53,الله يخليك ما تنساش تجيب الخبز,الأب كيهضر مع بنتو وهي راجعة من الخدمة,S'il te plaît n'oublie pas de prendre du pain.,family,الله يخليك هنا طلب مؤدب وماشي دعاء حرفي,false
+54,راه تقاد المشكل,موظف كيعلم زميلو أن الطابعة ولات خدامة,Le problème est réglé.,work,تقاد هنا بمعنى تصلح أو تحل المشكل,false
+55,ما زال خاصنا نراجعو هاد النقطة,الفريق كيوجد العرض ولقاو رقم محتاج التأكد,Il faut encore revoir ce point.,work,المراجعة هنا تدقيق ومناقشة النقطة قبل العرض,false
+56,صافي فهمت عليك دابا,صاحبان كيوضحو سوء تفاهم على خطة الخروج,D'accord je comprends mieux maintenant.,misunderstanding,صافي كتدل على انتهاء الشرح والوصول للفهم,false
+57,ما نقدرش نوعدك بحاجة ما متأكدش منها,صديق كيسول واش يقدر يجي يعاونو نهار السبت,Je ne peux pas te promettre quelque chose dont je ne suis pas sûr.,friendship,المتكلم كيرفض يعطي وعد غير مضمون بحذر,false
+58,خذ راحتك ما كاين استعجال,المضيفة كتخلي الضيف يكمل الماكلة على مهلو,Prends ton temps il n'y a pas d'urgence.,requests,خذ راحتك هنا تشجيع على عدم التسرع,false
+59,هاد القرار صعيب عليا,الأم خاصها تختار واش تنتقل لمدينة أخرى مع العائلة,Cette décision est difficile pour moi.,family,الصعوبة عاطفية بسبب أثر القرار على الحياة,false
+60,فرحت ملي شفتك,جوج قريبات تلاقاو بعد غياب طويل,Ça m'a fait plaisir de te voir.,friendship,فرحت كتعبّر على سرور اللقاء ماشي فقط على خبر مفرح,false
+61,حتى أنا تزعلت من اللي وقع,صديقين كيهضرو على خصام وقع بين أفراد المجموعة,Ça m'a peiné aussi ce qui s'est passé.,emotions,تزعلت هنا حزن أو انزعاج بسبب الواقعة,false
+62,ما بغيتش نبان قليل الاحترام,طالب تأخر على الأستاذ وباغي يعتذر على الدخول وسط الدرس,Je ne voulais pas paraître impoli.,studies,المقصود الخوف من أن يُفهم التصرف على أنه قلة احترام,false
+63,باقي كتفكر فداك الموضوع؟,صديقة كتسول صاحبتها واش ما زال كلام البارح مضايقها,Tu penses encore à cette histoire ?,friendship,داك الموضوع كيرجع للخلاف السابق المعروف بينهما,false
+64,خليه حتى يبرد عاد هضرو,الأخ كينصح خوته ما يكملوش النقاش وهما معصبين,Laissez-le se calmer puis reparlez-en.,family,يبرد مجازي بمعنى تهدأ الأعصاب قبل استئناف الحديث,false
+65,ماشي كل مرة غادي نقدر نجي,الصديق كيرفض طلب متكرر باش يوصل صاحبو بالسيارة,Je ne pourrai pas venir à chaque fois.,friendship,المتكلم كيرسم حد للتوقعات المتكررة بلا ما يقطع العلاقة,false
+66,واش تقدر تشرحها ليا بطريقة أخرى؟,طالبة ما فهماتش شرح قاعدة فالقسم,Tu peux me l'expliquer autrement ?,studies,الضمير كيرجع للقاعدة أو الفكرة اللي ما فهماتهاش,false
+67,هاد النقطة ما واضحة لياش,موظفة كتراجع شروط مشروع جديد فالاجتماع,Ce point n'est pas clair pour moi.,work,عدم الوضوح متعلق بشرط محدد فالمشروع,false
+68,خلينا نسمعو الرأي ديالها حتى للآخر,العائلة كتقرر فموضوع سفر وبنتهم ما كملاتش كلامها,Écoutons son avis jusqu'au bout.,family,المقصود إعطاؤها الكلمة كاملة قبل اتخاذ القرار,false
+69,كنعتذر ليك ما كانش خاصني نقولها,صديق قال كلمة جارحة فالنقاش ورجع اعتذر,Je te présente mes excuses. Je n'aurais pas dû dire ça.,friendship,الاعتذار صريح على كلام قيل وليس على فعل آخر,false
+70,داكشي اللي اتفقنا عليه ما تنفذش,شريكين فمشروع لاحظو أن موعد التسليم فات بلا إنجاز,Ce dont on avait convenu n'a pas été fait.,work,اللوم متعلق بعدم تنفيذ اتفاق سابق,false
+71,راه ماشي على خاطري,موظف اعتذر عن حضور عشاء بسبب مناوبة مفروضة,Ce n'est pas par choix de ma part.,work,التعبير يوضح أن الغياب مفروض بالظروف وليس رغبة شخصية,false
+72,أنا معاك فهاد الفكرة,زملاء كيقترحو يقسمو المهام باش يساليو المشروع,Je suis d'accord avec cette idée.,agreement,الموافقة على اقتراح تقسيم المهام فالسياق,false
+73,عندي تحفظ على هاد الطريقة,عضو فالفريق كيعترض بأدب على خطة فيها مخاطرة,Je suis réservé sur cette méthode.,disagreement,تحفظ كيعني عدم الاقتناع الكامل مع بقاء النقاش مهذبا,false
+74,واش نقدر ندخل نهضر معاك دقيقة؟,طالب باغي يسول الأستاذ بعد ما سالى الدرس,Est-ce que je peux entrer pour te parler une minute ?,requests,ندخل هنا طلب الإذن بالدخول للمكتب,false
+75,سمح ليا ما شفتش المساج ديالك,صديقة كتجاوب متأخرة على رسالة بعتها ليها صاحبتها,Excuse-moi je n'avais pas vu ton message.,misunderstanding,الاعتذار كيوضح سبب التأخر فالجواب,false
+76,ما تحسبنيش كنتهرب منك,صديق ما جاوبش على الاتصالات حيث كان خدام,Ne crois pas que je t'évite.,friendship,كنتهرب منك هنا معناها نتجنب التواصل معك,false
+77,خاصنا نكونو واضحين من الأول,جوج طلبة غادي يسكنو مجموعين وكيتفاهمو على المصاريف,Il faut qu'on soit clairs dès le départ.,everyday,الوضوح المقصود اتفاق مسبق على قواعد السكن,false
+78,نقدر نعتمد عليك فهاد المرة؟,أخت كتطلب من خوها يرافقها لموعد مهم,Est-ce que je peux compter sur toi cette fois ?,family,الاعتماد هنا طلب حضور ومساندة فموعد محدد,false
+79,كاين شي جديد على الطلب؟,زبون كيتبع ملف صيانة جهاز قدمو الأسبوع الماضي,Il y a du nouveau concernant la demande ?,work,الطلب هو ملف الصيانة المعروف من السياق,false
+80,مازال بكري على الخروج؟,طفل كيسول والديه واش يقدر يمشي يلعب قبل الغداء,Il est encore trop tôt pour sortir ?,family,السؤال على الوقت المناسب للخروج للعب,false
+81,عيط ليا ملي توصل,الأم كتطلب من ولدها يخبرها ملي يوصل للجامعة,Appelle-moi quand tu arrives.,family,عيط ليا تعني تواصل هاتفيا وليس ناديني بصوتك,false
+82,هاد الولد دار ليا صداع اليوم,الأم كتضحك مع ختها بعدما طفلها قلب الدار طول النهار,Ce petit m'en a fait voir aujourd'hui.,family,دار ليا صداع تعبير مجازي على التعب والإزعاج,false
+83,خدمتي عليها بزاف وخرجت مزيانة,زميل كيهني زميلتو على عرض حضراتو بعناية,Tu as beaucoup travaillé dessus et le résultat est réussi.,work,خرجت مزيانة راجعة للنتيجة النهائية ديال الخدمة,false
+84,ما عجبنيش الأسلوب ديالو ولكن الفكرة معقولة,أعضاء لجنة كيناقشو اقتراح زميل قدمو بطريقة حادة,Je n'ai pas aimé sa manière de faire mais l'idée se tient.,disagreement,التمييز هنا بين الأسلوب والفكرة كيسمح بموافقة جزئية,false
+85,شحال هادي ما تلاقيناش,صديقان تقابلو صدفة فالسوق بعد شهور من الغياب,Ça fait longtemps qu'on ne s'est pas vus.,friendship,شحال هادي كتدل على طول المدة منذ آخر لقاء,false
+86,خفت عليك ملي ما جاوبتيش,صاحبة عيطات مرات كثيرة وما لقاتش جواب حتى لليل,J'ai eu peur pour toi quand tu n'as pas répondu.,emotions,الخوف هنا قلق على سلامة الشخص بسبب انقطاع التواصل,false
+87,خليت ليك الماكلة فالفران,الأخت كتخبر خوها اللي راجع متأخر بالعشاء اللي وجدات ليه,Je t'ai laissé le repas dans le four.,family,الماكلة المحفوظة فالفران جاهزة ليه ياكلها,false
+88,مازال ما وصلنيش التحويل,موظف كيسول الإدارة على تحويل الراتب اللي تأخر,Je n'ai toujours pas reçu le virement.,work,التحويل هنا حوالة مالية ماشي انتقال لمكان آخر,false
+89,كون غير قلتيها ليا بكري,صديق عرف فآخر لحظة أن الرحلة تبدلات وكان يقدر يبدل خطتو,Tu aurais dû me le dire plus tôt.,misunderstanding,صيغة الندم فيها عتاب خفيف على تأخر الإخبار,false
+90,ماشي معقول تبقى تسنى هكا,مسافر كيشكي من تأخر الحافلة بلا إعلان,Ce n'est pas normal de devoir attendre comme ça.,everyday,الاعتراض على طول الانتظار والغياب ديال المعلومة,false
+91,راني كنقلب على خدمة,شاب كيهضر مع خالتو على خطوتو من بعد التخرج,Je cherche du travail en ce moment.,work,كنقلب على خدمة هنا بحث عن عمل وليس البحث داخل مكان,false
+92,تبارك الله عليك عاونتيني بزاف,طالبة كتشكر زميلتها اللي عاوناتها تراجع قبل الامتحان,Merci beaucoup tu m'as vraiment aidée.,studies,تبارك الله عليك شكر وتقدير فهاد السياق,false
+93,نقدر ناخد نهار راحة؟,موظف حاس بالإرهاق وباغي يطلب يوم عطلة من المسؤولة,Est-ce que je peux prendre un jour de congé ?,work,نهار راحة هنا يوم غياب مرخص من العمل,false
+94,البرد داخل من الشرجم,الطفل كيهضر مع خوه والنافذة محلولة فالليل,Le froid entre par la fenêtre.,everyday,الشرجم هي النافذة والعبارة تلميح باش يتسد الشرجم,false
+95,الطوبيس فاتني,طالبة وصلت للموقف بعدما مشات الحافلة اللي كانت باغا تركب,Le bus m'est passé sous le nez.,everyday,فاتني تعني ما لحقتش الحافلة ماشي أنها مرت بها فقط,false
+96,ما بقاتش عندي الطاقة نخرج,بعد أسبوع متعب صديقتها كتقترح عليها تمشي لحفلة,Je n'ai plus l'énergie de sortir.,emotions,العبارة رفض بسبب الإرهاق وليس بسبب عدم الرغبة فالصديقة,false
+97,واش نبدلو الموضوع؟,نقاش عائلي بدا كيرجع لخلاف قديم ومؤلم,Est-ce qu'on peut changer de sujet ?,family,اقتراح لتفادي موضوع حساس فهاد اللحظة,false
+98,هادي غير سوء تفاهم,جوج زملاء اكتاشفو أن كل واحد فهم موعد التسليم بطريقة مختلفة,Ce n'est qu'un malentendu.,misunderstanding,العبارة كتقلل التوتر بعد اكتشاف اختلاف الفهم,false
+99,حتى إلا اختلفنا نبقاو صحاب,جوج صحاب كيتناقشو فالرأي وواحد باغي يطمن الآخر,Même si on n'est pas d'accord on reste amis.,friendship,الاختلاف هنا اختلاف الرأي وما كيعنيش نهاية الصداقة,false
+100,غادي نرجعها ليك نهار الحد,صاحبة كترد على صديقتها كتاب استلفاتو ووعداتها بموعد,Je te le rendrai dimanche.,friendship,الضمير راجع للكتاب والسياق كيوضح موعد الإرجاع,false
